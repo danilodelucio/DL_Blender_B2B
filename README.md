@@ -1,3 +1,7 @@
+> [!WARNING]
+> **The DL_FileOutput add-on is outdated and does not work in Blender 5.0 and later.**
+> Please use [**B-PASS**](https://github.com/danilodelucio/B-PASS) instead: a brand-new add-on, rewritten from scratch for Blender 5, that sets up your render passes and the File Output node automatically. 🚀
+
 ![cover_v004](https://github.com/user-attachments/assets/21cc0807-887e-4b8b-827e-c3472cd720cb)
 
 
